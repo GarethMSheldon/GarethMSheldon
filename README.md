@@ -235,8 +235,8 @@ The boss is never one thing. It is the path between exposed services, excessive 
 ### Information Security Engineer | 5CA
 **July 2026 - Present**
 
-- Secure an internal Microsoft Entra ID tenant with approximately 6,000 managed devices, 131 Conditional Access policies and 300+ enterprise applications.
-- Work across 20+ Azure subscriptions and 100+ resource groups, including an Azure Virtual Desktop estate with approximately 1,400 combined users, session hosts, virtual desktops and supporting resources.
+- Secure an internal Microsoft Entra ID tenant with approximately 10000 managed devices, Over 100 Conditional Access policies and 300+ enterprise applications.
+- Work across 100+ Azure subscriptions and 100+ resource groups, including an Azure Virtual Desktop estate with approximately 1,400 combined users, session hosts, virtual desktops and supporting resources.
 - Design and improve Azure security architecture, including Azure Front Door, WAF policies, origin restrictions, managed rules, custom rules, rate limiting and bot protection.
 - Govern privileged access through Entra PIM, Azure RBAC, Conditional Access and Azure Policy.
 - Review application security, API access, managed identities, service principals, secrets and production readiness.
