@@ -85,7 +85,7 @@ AI agent and MCP server security, prompt-injection assessment, API security and 
 
 ## <a name="mission-select"><img src="assets/arcade/h-missions.svg" width="100%" alt="03 - Mission Select" /></a>
 
-Pick a mission. Every card uses artwork of the same dimensions and an equal two-column layout.
+Pick a mission. Each card links straight to the repository.
 
 <table width="100%" cellpadding="8" cellspacing="0">
 <tr>
@@ -119,7 +119,7 @@ A GUI-based PowerShell application using WinForms/WPF, consolidating 60+ automat
 
 **[CVE Detection Engineering](https://github.com/GarethMSheldon/React2Shell-CVE-2025-55182-Detector)**
 
-Detection logic and vulnerability research using KQL, YARA and MITRE ATT&CK mapping. Public detector work includes React2Shell CVE-2025-55182.
+Detection logic and vulnerability research using KQL, YARA and MITRE ATT&CK mapping. Public detector work includes React2Shell CVE-2025-55182 and motionEye CVE-2025-60787.
 
 `KQL` `YARA` `MITRE ATT&CK`
 
@@ -183,8 +183,35 @@ A separate portfolio project presenting security engineering, cloud architecture
 `HTML` `PORTFOLIO` `SECURITY ENGINEERING`
 
 </td>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GarethMSheldon/NemesIIS-Detector"><img src="assets/arcade/card-nemesiis.svg" width="100%" alt="NemesIIS Detector - IIS threat hunting for CVE-2026-142748" /></a>
+
+**[NemesIIS Detector](https://github.com/GarethMSheldon/NemesIIS-Detector)**
+
+A PowerShell security assessment and threat-hunting tool for NemesIIS (CVE-2026-142748). It covers IIS log analysis, .NET inventory and detection of suspicious requests.
+
+`POWERSHELL` `IIS` `CVE RESEARCH` `THREAT HUNTING`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GarethMSheldon/canspy-tui"><img src="assets/arcade/card-canbus.svg" width="100%" alt="CAN Bus Analyzer - OBD-II and SAE J1939 terminal UI" /></a>
+
+**[canspy-tui](https://github.com/GarethMSheldon/canspy-tui)**
+
+A lightweight, terminal-only analyzer for CAN bus traffic in cars and trucks. It includes decoders for OBD-II (passenger cars) and SAE J1939 (heavy vehicles).
+
+`PYTHON` `CAN BUS` `OBD-II` `SAE J1939`
+
+</td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="assets/arcade/rune-divider.svg" width="100%" alt="Runic divider" />
+</p>
 
 ## <a name="loot"><img src="assets/arcade/h-loot.svg" width="100%" alt="04 - Project Vault" /></a>
 
@@ -198,6 +225,11 @@ Some more builds are in the vault. Open the inventory to see additional labs and
 - **[MikroTik Port Scanner Protection](https://github.com/GarethMSheldon/mikrotik-port-scanner-protection):** network-focused defensive tooling.
 - **[MikLink PortToPython](https://github.com/GarethMSheldon/MikLink-PortToPython):** MikroTik and Python integration project.
 - **[Neural BCI Firewall Concept](https://github.com/GarethMSheldon/neural-bci-firewall-conceptual):** conceptual security research for brain-computer interface systems.
+- **[aether-network-scan](https://github.com/GarethMSheldon/aether-network-scan):** containerised network mapper with multi-threading and banner grabbing to identify running software.
+- **[Clippit-Search](https://github.com/GarethMSheldon/Clippit-Search):** instant file search with an XP-era Clippy assistant.
+- **[Vulnlab](https://github.com/GarethMSheldon/Vulnlab):** Python project, MIT licensed.
+- **[AWS Cloud Security Response Platform](https://github.com/GarethMSheldon/aws-cloud-security-response-platform):** Python cloud security project, MIT licensed.
+- **[infosec_helmetjs](https://github.com/GarethMSheldon/infosec_helmetjs):** JavaScript security project.
 
 ### Additional engineering and lab work
 
@@ -421,6 +453,10 @@ Browse the public repositories in Mission Select, visit my portfolio, or review 
 </details>
 
 ## <a name="connect"><img src="assets/arcade/h-connect.svg" width="100%" alt="11 - Connect Player 001" /></a>
+
+<p align="center">
+  <img src="assets/arcade/rune-divider.svg" width="100%" alt="Runic divider" />
+</p>
 
 <div align="center">
 
