@@ -13,7 +13,7 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-39FF14?style=for-the-badge&logo=vercel&logoColor=black)](https://v0-garethsheldon.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-00BFFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gareth-sheldon/)
-[![Credly](https://img.shields.io/badge/CREDENTIALS-FFD700?style=for-the-badge&logo=credly&logoColor=black)](https://www.credly.com/users/gareth-sheldon)
+[![Credly](https://img.shields.io/badge/CREDLY-FFD700?style=for-the-badge&logo=credly&logoColor=black)](https://www.credly.com/users/gareth-sheldon)
 [![Hack The Box](https://img.shields.io/badge/HACK_THE_BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/1246812)
 </details>
 
@@ -183,6 +183,7 @@ A separate portfolio project presenting security engineering, cloud architecture
 `HTML` `PORTFOLIO` `SECURITY ENGINEERING`
 
 </td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -267,8 +268,8 @@ The boss is never one thing. It is the path between exposed services, excessive 
 ### Information Security Engineer | 5CA
 **July 2026 - Present**
 
-- Secure an internal Microsoft Entra ID tenant with approximately 10000 managed devices, Over 100 Conditional Access policies and 300+ enterprise applications.
-- Work across 100+ Azure subscriptions and 100+ resource groups, including an Azure Virtual Desktop estate with approximately 1,400 combined users, session hosts, virtual desktops and supporting resources.
+- Secure an internal Microsoft Entra ID tenant with managed devices, Conditional Access policies and enterprise applications.
+- Work across Azure subscriptions and resource groups, including an Azure Virtual Desktop estate with users, session hosts, virtual desktops and supporting resources.
 - Design and improve Azure security architecture, including Azure Front Door, WAF policies, origin restrictions, managed rules, custom rules, rate limiting and bot protection.
 - Govern privileged access through Entra PIM, Azure RBAC, Conditional Access and Azure Policy.
 - Review application security, API access, managed identities, service principals, secrets and production readiness.
