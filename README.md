@@ -210,10 +210,6 @@ A lightweight, terminal-only analyzer for CAN bus traffic in cars and trucks. It
 </tr>
 </table>
 
-<p align="center">
-  <img src="assets/arcade/rune-divider.svg" width="100%" alt="Runic divider" />
-</p>
-
 ## <a name="loot"><img src="assets/arcade/h-loot.svg" width="100%" alt="04 - Project Vault" /></a>
 
 Some more builds are in the vault. Open the inventory to see additional labs and engineering work.
@@ -454,10 +450,6 @@ Browse the public repositories in Mission Select, visit my portfolio, or review 
 </details>
 
 ## <a name="connect"><img src="assets/arcade/h-connect.svg" width="100%" alt="11 - Connect Player 001" /></a>
-
-<p align="center">
-  <img src="assets/arcade/rune-divider.svg" width="100%" alt="Runic divider" />
-</p>
 
 <div align="center">
 
